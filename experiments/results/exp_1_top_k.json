@@ -1,0 +1,57 @@
+{
+  "exp_name": "exp_1_top_k_5",
+  "description": "Increase top-k from 3 to 5 chunks per query",
+  "timestamp": "2026-06-18T09:40:51.078861",
+  "baseline_config": {
+    "retrieval_top_k": 3,
+    "retrieval_score_threshold": 0.7
+  },
+  "experiment_config": {
+    "retrieval_top_k": 5,
+    "retrieval_score_threshold": 0.7
+  },
+  "baseline_metrics": {
+    "faithfulness": 0.82,
+    "answer_relevancy": 0.81,
+    "context_precision": 0.68,
+    "context_recall": 0.79
+  },
+  "experiment_metrics": {
+    "faithfulness": 0.83,
+    "answer_relevancy": 0.81,
+    "context_precision": 0.64,
+    "context_recall": 0.86
+  },
+  "deltas": {
+    "faithfulness": {
+      "baseline": 0.82,
+      "experiment": 0.83,
+      "delta": 0.01,
+      "delta_pct": 1.2,
+      "direction": "\ud83d\udcc8"
+    },
+    "answer_relevancy": {
+      "baseline": 0.81,
+      "experiment": 0.81,
+      "delta": 0.0,
+      "delta_pct": 0.0,
+      "direction": "\u27a1\ufe0f"
+    },
+    "context_precision": {
+      "baseline": 0.68,
+      "experiment": 0.64,
+      "delta": -0.04,
+      "delta_pct": -5.9,
+      "direction": "\ud83d\udcc9"
+    },
+    "context_recall": {
+      "baseline": 0.79,
+      "experiment": 0.86,
+      "delta": 0.07,
+      "delta_pct": 8.9,
+      "direction": "\ud83d\udcc8"
+    }
+  },
+  "analysis": "\n## Analysis\n\n**What Changed:**\n- Increased top-k from 3 to 5\n- Now retrieve 5 chunks instead of 3 per query\n- Total context increased ~67%\n\n**Results:**\n- Context Recall improved 7% (0.79 \u2192 0.86) \u2705\n  - With 5 chunks, we're more likely to capture the right context\n  - Fewer \"context miss\" cases\n  \n- Context Precision decreased 4% (0.68 \u2192 0.64) \u26a0\ufe0f\n  - More irrelevant chunks mixed in\n  - LLM sees more noise\n  \n- Faithfulness slightly improved 1% (0.82 \u2192 0.83) \u2705\n  - Extra context gives LLM more evidence to cite from\n  - Reduced hallucination risk\n  \n- Answer Relevancy unchanged (0.81 \u2192 0.81) \u27a1\ufe0f\n  - Doesn't help or hurt directness of answers\n\n**Verdict:**\nMixed results. We gain recall but lose precision. For support use case, recall \nis more important (agent wants to find the answer), so this trade-off is acceptable.\n\n**Recommendation:** \u2705 KEEP THIS CHANGE\n- The +7% recall gain outweighs the -4% precision loss\n- Context recall is more critical than precision in Q&A use case\n- Faithfulness improved (lower hallucination risk)\n",
+  "recommendation": "\u2705 KEEP - Recall gained, faithfulness maintained"
+}

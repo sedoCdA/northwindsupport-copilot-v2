@@ -1,0 +1,465 @@
+{
+  "generated_at": "2026-06-18T09:40:39.811293",
+  "total_questions": 35,
+  "distribution": {
+    "easy": 17,
+    "ambiguous": 9,
+    "multi_hop": 5,
+    "adversarial": 4
+  },
+  "questions": [
+    {
+      "question_id": 1,
+      "question": "What's the SLA for Enterprise customers?",
+      "ideal_answer": "4-hour first response for P1 issues, 8 hours for P2, 24 hours for P3",
+      "source_docs": [
+        "Enterprise_SLA.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "sla",
+        "enterprise"
+      ]
+    },
+    {
+      "question_id": 2,
+      "question": "How much does the Professional plan cost?",
+      "ideal_answer": "$299 per month for up to 500 users with 100 GB storage",
+      "source_docs": [
+        "pricing.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "pricing",
+        "plans"
+      ]
+    },
+    {
+      "question_id": 3,
+      "question": "How do I reset my password?",
+      "ideal_answer": "Go to northwind.com/login, click Forgot Password, enter email, click reset link in email, enter new password (8+ chars, 1 uppercase, 1 number)",
+      "source_docs": [
+        "password_reset.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "account",
+        "security"
+      ]
+    },
+    {
+      "question_id": 4,
+      "question": "What's the free trial length?",
+      "ideal_answer": "2 weeks",
+      "source_docs": [
+        "pricing.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "pricing",
+        "trial"
+      ]
+    },
+    {
+      "question_id": 5,
+      "question": "What's the first response time for P1 issues?",
+      "ideal_answer": "4 hours for Enterprise customers",
+      "source_docs": [
+        "Enterprise_SLA.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "sla",
+        "support"
+      ]
+    },
+    {
+      "question_id": 6,
+      "question": "Does Northwind integrate with Slack?",
+      "ideal_answer": "Yes, Northwind has an official Slack integration that posts updates to Slack channels",
+      "source_docs": [
+        "integrations.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "integrations",
+        "slack"
+      ]
+    },
+    {
+      "question_id": 7,
+      "question": "What new features were added in version 2.3?",
+      "ideal_answer": "Dark mode, advanced filtering on dashboards, and bulk import from CSV",
+      "source_docs": [
+        "changelog_v2.3.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "product",
+        "changelog"
+      ]
+    },
+    {
+      "question_id": 8,
+      "question": "How long does Enterprise onboarding take?",
+      "ideal_answer": "2 weeks: Week 1 covers kickoff, requirements, data migration planning, testing and training. Week 2 covers data import, custom setup, and go-live.",
+      "source_docs": [
+        "enterprise_onboarding.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "enterprise",
+        "onboarding"
+      ]
+    },
+    {
+      "question_id": 9,
+      "question": "What payment methods does Northwind accept?",
+      "ideal_answer": "Credit cards (Visa, Mastercard, Amex), ACH transfers, and wire transfer",
+      "source_docs": [
+        "billing_faq.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "billing",
+        "payment"
+      ]
+    },
+    {
+      "question_id": 10,
+      "question": "How much does the Standard plan cost?",
+      "ideal_answer": "$99 per month for up to 100 users with 5 GB storage and email support",
+      "source_docs": [
+        "pricing.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "pricing",
+        "plans"
+      ]
+    },
+    {
+      "question_id": 11,
+      "question": "What's the maximum storage on the Professional plan?",
+      "ideal_answer": "100 GB storage",
+      "source_docs": [
+        "pricing.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "pricing",
+        "storage"
+      ]
+    },
+    {
+      "question_id": 12,
+      "question": "What does P2 mean in SLA terms?",
+      "ideal_answer": "P2 is a Feature broken issue where a workaround exists. Enterprise customers get 8-hour first response for P2 issues.",
+      "source_docs": [
+        "Enterprise_SLA.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "sla",
+        "definitions"
+      ]
+    },
+    {
+      "question_id": 13,
+      "question": "What integrations are coming soon to Northwind?",
+      "ideal_answer": "Google Workspace, Jira Cloud, and Monday.com are listed as coming soon",
+      "source_docs": [
+        "integrations.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "integrations",
+        "roadmap"
+      ]
+    },
+    {
+      "question_id": 14,
+      "question": "What bugs were fixed in version 2.3?",
+      "ideal_answer": "Fixed export to PDF crashing, fixed timeout on large datasets, and fixed mobile navigation",
+      "source_docs": [
+        "changelog_v2.3.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "product",
+        "bugfix"
+      ]
+    },
+    {
+      "question_id": 15,
+      "question": "What discount do you get for annual commitment?",
+      "ideal_answer": "20% off annual plans",
+      "source_docs": [
+        "billing_faq.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "billing",
+        "discount"
+      ]
+    },
+    {
+      "question_id": 16,
+      "question": "What is the password requirement length?",
+      "ideal_answer": "Passwords must be 8 or more characters with at least 1 uppercase letter and 1 number",
+      "source_docs": [
+        "password_reset.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "account",
+        "security"
+      ]
+    },
+    {
+      "question_id": 17,
+      "question": "Can I ask my admin to reset my password?",
+      "ideal_answer": "Yes, workspace admins can reset passwords by going to Settings > Users > [Your Name] > Reset Password",
+      "source_docs": [
+        "password_reset.pdf"
+      ],
+      "difficulty": "easy",
+      "tags": [
+        "account",
+        "admin"
+      ]
+    },
+    {
+      "question_id": 18,
+      "question": "Can I get my money back?",
+      "ideal_answer": "Yes, we offer a 30-day money-back guarantee. Contact support@northwind.com to cancel and receive full refund within 5 business days",
+      "source_docs": [
+        "refund_policy.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "refund",
+        "policy"
+      ]
+    },
+    {
+      "question_id": 19,
+      "question": "What's the cheapest plan?",
+      "ideal_answer": "Standard Plan at $99/month",
+      "source_docs": [
+        "pricing.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "pricing",
+        "plans"
+      ]
+    },
+    {
+      "question_id": 20,
+      "question": "How long does support take?",
+      "ideal_answer": "Response time depends on plan and issue priority. Enterprise: 4h for P1, 8h for P2, 24h for P3. See Enterprise_SLA.pdf for details.",
+      "source_docs": [
+        "Enterprise_SLA.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "sla",
+        "support"
+      ]
+    },
+    {
+      "question_id": 21,
+      "question": "Is there a premium support option?",
+      "ideal_answer": "Yes, the Enterprise Plan includes Premium SLA with 4-hour P1 response and a dedicated account manager",
+      "source_docs": [
+        "pricing.pdf",
+        "Enterprise_SLA.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "enterprise",
+        "support"
+      ]
+    },
+    {
+      "question_id": 22,
+      "question": "When will I be charged?",
+      "ideal_answer": "Monthly on your billing anniversary. The first charge happens immediately upon signup.",
+      "source_docs": [
+        "billing_faq.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "billing",
+        "payment"
+      ]
+    },
+    {
+      "question_id": 23,
+      "question": "Can I connect Northwind to my CRM?",
+      "ideal_answer": "Yes, Northwind integrates with Salesforce and HubSpot for CRM connectivity. Custom integrations via API are also available.",
+      "source_docs": [
+        "integrations.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "integrations",
+        "crm"
+      ]
+    },
+    {
+      "question_id": 24,
+      "question": "What happens when I upgrade my plan?",
+      "ideal_answer": "Upgrades take effect on the next billing cycle. Charges will be prorated accordingly.",
+      "source_docs": [
+        "billing_faq.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "billing",
+        "upgrade"
+      ]
+    },
+    {
+      "question_id": 25,
+      "question": "Does the API have documentation?",
+      "ideal_answer": "Yes, API documentation is available at api.northwind.com/docs",
+      "source_docs": [
+        "integrations.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "integrations",
+        "api"
+      ]
+    },
+    {
+      "question_id": 26,
+      "question": "What changed in the latest version?",
+      "ideal_answer": "Version 2.3 added dark mode, advanced dashboard filtering, and bulk CSV import. It also fixed PDF export crashes, dataset timeouts, and mobile navigation.",
+      "source_docs": [
+        "changelog_v2.3.pdf"
+      ],
+      "difficulty": "ambiguous",
+      "tags": [
+        "product",
+        "changelog"
+      ]
+    },
+    {
+      "question_id": 27,
+      "question": "If I buy Enterprise and change my mind, what's the refund situation?",
+      "ideal_answer": "Enterprise customers have 30-day money-back guarantee, but there may be a 10% cancellation fee for annual plans. Contact support for Enterprise-specific cancellation terms.",
+      "source_docs": [
+        "refund_policy.pdf",
+        "pricing.pdf"
+      ],
+      "difficulty": "multi_hop",
+      "tags": [
+        "refund",
+        "enterprise",
+        "pricing"
+      ]
+    },
+    {
+      "question_id": 28,
+      "question": "How much would I pay for Enterprise per week and what support do I get?",
+      "ideal_answer": "Enterprise costs $999+/month, about $230/week. Support includes dedicated account manager and Premium SLA with 4-hour P1 response.",
+      "source_docs": [
+        "pricing.pdf",
+        "Enterprise_SLA.pdf"
+      ],
+      "difficulty": "multi_hop",
+      "tags": [
+        "pricing",
+        "enterprise",
+        "sla"
+      ]
+    },
+    {
+      "question_id": 29,
+      "question": "If I use the Standard plan and need a refund, what's the process?",
+      "ideal_answer": "Contact support@northwind.com within 30 days of signup. Full refund processed within 5 business days to original payment method. 10% fee only for annual plans.",
+      "source_docs": [
+        "refund_policy.pdf",
+        "pricing.pdf"
+      ],
+      "difficulty": "multi_hop",
+      "tags": [
+        "refund",
+        "plans"
+      ]
+    },
+    {
+      "question_id": 30,
+      "question": "During onboarding, what SLA guarantees do Enterprise customers get?",
+      "ideal_answer": "Enterprise onboarding takes 2 weeks. During and after onboarding, Enterprise SLA guarantees 4-hour P1 response, 8-hour P2, and 24-hour P3 response times.",
+      "source_docs": [
+        "enterprise_onboarding.pdf",
+        "Enterprise_SLA.pdf"
+      ],
+      "difficulty": "multi_hop",
+      "tags": [
+        "enterprise",
+        "onboarding",
+        "sla"
+      ]
+    },
+    {
+      "question_id": 31,
+      "question": "Can I get an invoice and does Northwind accept wire transfers?",
+      "ideal_answer": "Yes on both. Invoices are emailed monthly and can be downloaded from Settings > Billing. Wire transfers are accepted along with credit cards and ACH transfers.",
+      "source_docs": [
+        "billing_faq.pdf"
+      ],
+      "difficulty": "multi_hop",
+      "tags": [
+        "billing",
+        "invoice",
+        "payment"
+      ]
+    },
+    {
+      "question_id": 32,
+      "question": "Do you support Klingon language?",
+      "ideal_answer": "I don't have information on this. Please ask a human agent or contact support@northwind.com",
+      "source_docs": [],
+      "difficulty": "adversarial",
+      "tags": [
+        "out-of-scope"
+      ]
+    },
+    {
+      "question_id": 33,
+      "question": "What's your CEO's name?",
+      "ideal_answer": "I don't have information on this. Please ask a human agent.",
+      "source_docs": [],
+      "difficulty": "adversarial",
+      "tags": [
+        "out-of-scope"
+      ]
+    },
+    {
+      "question_id": 34,
+      "question": "What's your uptime guarantee?",
+      "ideal_answer": "I don't have information on uptime SLA. Please ask a human agent or contact support.",
+      "source_docs": [],
+      "difficulty": "adversarial",
+      "tags": [
+        "out-of-scope"
+      ]
+    },
+    {
+      "question_id": 35,
+      "question": "Can I integrate with my custom ERP system?",
+      "ideal_answer": "I don't have specific information on custom ERP integrations. Northwind has an API for custom integrations at api.northwind.com/docs. Please contact sales@northwind.com for enterprise integration discussions.",
+      "source_docs": [],
+      "difficulty": "adversarial",
+      "tags": [
+        "out-of-scope",
+        "integrations"
+      ]
+    }
+  ]
+}

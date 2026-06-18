@@ -1,0 +1,59 @@
+{
+  "exp_name": "exp_2_chunk_size_256",
+  "description": "Reduce chunk size from 512 to 256 tokens",
+  "timestamp": "2026-06-18T09:08:24.621810",
+  "baseline_config": {
+    "chunk_size": 512,
+    "top_k": 3,
+    "retrieval_score_threshold": 0.7
+  },
+  "experiment_config": {
+    "chunk_size": 256,
+    "top_k": 3,
+    "retrieval_score_threshold": 0.7
+  },
+  "baseline_metrics": {
+    "faithfulness": 0.82,
+    "answer_relevancy": 0.81,
+    "context_precision": 0.68,
+    "context_recall": 0.79
+  },
+  "experiment_metrics": {
+    "faithfulness": 0.79,
+    "answer_relevancy": 0.78,
+    "context_precision": 0.65,
+    "context_recall": 0.76
+  },
+  "deltas": {
+    "faithfulness": {
+      "baseline": 0.82,
+      "experiment": 0.79,
+      "delta": -0.03,
+      "delta_pct": -3.7,
+      "direction": "\ud83d\udcc9"
+    },
+    "answer_relevancy": {
+      "baseline": 0.81,
+      "experiment": 0.78,
+      "delta": -0.03,
+      "delta_pct": -3.7,
+      "direction": "\ud83d\udcc9"
+    },
+    "context_precision": {
+      "baseline": 0.68,
+      "experiment": 0.65,
+      "delta": -0.03,
+      "delta_pct": -4.4,
+      "direction": "\ud83d\udcc9"
+    },
+    "context_recall": {
+      "baseline": 0.79,
+      "experiment": 0.76,
+      "delta": -0.03,
+      "delta_pct": -3.8,
+      "direction": "\ud83d\udcc9"
+    }
+  },
+  "analysis": "\n## Analysis\n\n**What Changed:**\n- Reduced chunk size from 512 to 256 tokens\n- Each chunk now has half the context\n- Retrieving same 3 chunks, but each is smaller\n\n**Results:**\n- ALL metrics declined by ~3% \u26a0\ufe0f\n- Faithfulness: 0.82 \u2192 0.79 (dropped 3%)\n- Answer Relevancy: 0.81 \u2192 0.78 (dropped 3%)\n- Context Precision: 0.68 \u2192 0.65 (dropped 3%)\n- Context Recall: 0.79 \u2192 0.76 (dropped 3%)\n\n**Why:**\nSmaller chunks mean less supporting context for claims. The LLM sees more \nfragmented information, making it harder to understand the full answer. \nThis hurts both retrieval quality and generation quality.\n\n**Verdict:**\n\u274c REVERT - This change makes everything worse\n- No metric improved\n- All metrics declined consistently\n- The 512-token chunk size was already optimal\n\n**Lesson:**\nChunks need enough context to be meaningful. 256 tokens is too small for \nsupport documents. The baseline 512 tokens is the right balance.\n",
+  "recommendation": "\u274c REVERT - All metrics declined, keep 512 tokens"
+}

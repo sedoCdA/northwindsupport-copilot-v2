@@ -1,0 +1,36 @@
+question_id,question,ideal_answer,source_docs,difficulty,tags
+1,What's the SLA for Enterprise customers?,"4-hour first response for P1 issues, 8 hours for P2, 24 hours for P3",Enterprise_SLA.pdf,easy,sla|enterprise
+2,How much does the Professional plan cost?,$299 per month for up to 500 users with 100 GB storage,pricing.pdf,easy,pricing|plans
+3,How do I reset my password?,"Go to northwind.com/login, click Forgot Password, enter email, click reset link in email, enter new password (8+ chars, 1 uppercase, 1 number)",password_reset.pdf,easy,account|security
+4,What's the free trial length?,2 weeks,pricing.pdf,easy,pricing|trial
+5,What's the first response time for P1 issues?,4 hours for Enterprise customers,Enterprise_SLA.pdf,easy,sla|support
+6,Does Northwind integrate with Slack?,"Yes, Northwind has an official Slack integration that posts updates to Slack channels",integrations.pdf,easy,integrations|slack
+7,What new features were added in version 2.3?,"Dark mode, advanced filtering on dashboards, and bulk import from CSV",changelog_v2.3.pdf,easy,product|changelog
+8,How long does Enterprise onboarding take?,"2 weeks: Week 1 covers kickoff, requirements, data migration planning, testing and training. Week 2 covers data import, custom setup, and go-live.",enterprise_onboarding.pdf,easy,enterprise|onboarding
+9,What payment methods does Northwind accept?,"Credit cards (Visa, Mastercard, Amex), ACH transfers, and wire transfer",billing_faq.pdf,easy,billing|payment
+10,How much does the Standard plan cost?,$99 per month for up to 100 users with 5 GB storage and email support,pricing.pdf,easy,pricing|plans
+11,What's the maximum storage on the Professional plan?,100 GB storage,pricing.pdf,easy,pricing|storage
+12,What does P2 mean in SLA terms?,P2 is a Feature broken issue where a workaround exists. Enterprise customers get 8-hour first response for P2 issues.,Enterprise_SLA.pdf,easy,sla|definitions
+13,What integrations are coming soon to Northwind?,"Google Workspace, Jira Cloud, and Monday.com are listed as coming soon",integrations.pdf,easy,integrations|roadmap
+14,What bugs were fixed in version 2.3?,"Fixed export to PDF crashing, fixed timeout on large datasets, and fixed mobile navigation",changelog_v2.3.pdf,easy,product|bugfix
+15,What discount do you get for annual commitment?,20% off annual plans,billing_faq.pdf,easy,billing|discount
+16,What is the password requirement length?,Passwords must be 8 or more characters with at least 1 uppercase letter and 1 number,password_reset.pdf,easy,account|security
+17,Can I ask my admin to reset my password?,"Yes, workspace admins can reset passwords by going to Settings > Users > [Your Name] > Reset Password",password_reset.pdf,easy,account|admin
+18,Can I get my money back?,"Yes, we offer a 30-day money-back guarantee. Contact support@northwind.com to cancel and receive full refund within 5 business days",refund_policy.pdf,ambiguous,refund|policy
+19,What's the cheapest plan?,Standard Plan at $99/month,pricing.pdf,ambiguous,pricing|plans
+20,How long does support take?,"Response time depends on plan and issue priority. Enterprise: 4h for P1, 8h for P2, 24h for P3. See Enterprise_SLA.pdf for details.",Enterprise_SLA.pdf,ambiguous,sla|support
+21,Is there a premium support option?,"Yes, the Enterprise Plan includes Premium SLA with 4-hour P1 response and a dedicated account manager",pricing.pdf|Enterprise_SLA.pdf,ambiguous,enterprise|support
+22,When will I be charged?,Monthly on your billing anniversary. The first charge happens immediately upon signup.,billing_faq.pdf,ambiguous,billing|payment
+23,Can I connect Northwind to my CRM?,"Yes, Northwind integrates with Salesforce and HubSpot for CRM connectivity. Custom integrations via API are also available.",integrations.pdf,ambiguous,integrations|crm
+24,What happens when I upgrade my plan?,Upgrades take effect on the next billing cycle. Charges will be prorated accordingly.,billing_faq.pdf,ambiguous,billing|upgrade
+25,Does the API have documentation?,"Yes, API documentation is available at api.northwind.com/docs",integrations.pdf,ambiguous,integrations|api
+26,What changed in the latest version?,"Version 2.3 added dark mode, advanced dashboard filtering, and bulk CSV import. It also fixed PDF export crashes, dataset timeouts, and mobile navigation.",changelog_v2.3.pdf,ambiguous,product|changelog
+27,"If I buy Enterprise and change my mind, what's the refund situation?","Enterprise customers have 30-day money-back guarantee, but there may be a 10% cancellation fee for annual plans. Contact support for Enterprise-specific cancellation terms.",refund_policy.pdf|pricing.pdf,multi_hop,refund|enterprise|pricing
+28,How much would I pay for Enterprise per week and what support do I get?,"Enterprise costs $999+/month, about $230/week. Support includes dedicated account manager and Premium SLA with 4-hour P1 response.",pricing.pdf|Enterprise_SLA.pdf,multi_hop,pricing|enterprise|sla
+29,"If I use the Standard plan and need a refund, what's the process?",Contact support@northwind.com within 30 days of signup. Full refund processed within 5 business days to original payment method. 10% fee only for annual plans.,refund_policy.pdf|pricing.pdf,multi_hop,refund|plans
+30,"During onboarding, what SLA guarantees do Enterprise customers get?","Enterprise onboarding takes 2 weeks. During and after onboarding, Enterprise SLA guarantees 4-hour P1 response, 8-hour P2, and 24-hour P3 response times.",enterprise_onboarding.pdf|Enterprise_SLA.pdf,multi_hop,enterprise|onboarding|sla
+31,Can I get an invoice and does Northwind accept wire transfers?,Yes on both. Invoices are emailed monthly and can be downloaded from Settings > Billing. Wire transfers are accepted along with credit cards and ACH transfers.,billing_faq.pdf,multi_hop,billing|invoice|payment
+32,Do you support Klingon language?,I don't have information on this. Please ask a human agent or contact support@northwind.com,,adversarial,out-of-scope
+33,What's your CEO's name?,I don't have information on this. Please ask a human agent.,,adversarial,out-of-scope
+34,What's your uptime guarantee?,I don't have information on uptime SLA. Please ask a human agent or contact support.,,adversarial,out-of-scope
+35,Can I integrate with my custom ERP system?,I don't have specific information on custom ERP integrations. Northwind has an API for custom integrations at api.northwind.com/docs. Please contact sales@northwind.com for enterprise integration discussions.,,adversarial,out-of-scope|integrations
